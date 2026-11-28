@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en" style="--body-background-color: @white; --header-top: 0; --section-notifications: 5.3rem; --nosession-login-margin: 1rem 0 1rem 6rem; --header-login-margin: 0.7rem 2.7rem 0rem 1rem; --header-login-width: 21rem; --content-padding-bottom: 2rem; --sidenav-top: 4rem; --sidenav-toggle-bottom: 0rem; --pendo-resource-center-container: 4rem; --layout-height: 1122px; --modal-display: block; --modal-width: 40rem; --modal-top: 481.7px; --modal-bottom: 481.7px; --modal-left: 1176px; --modal-max-height: 1162px; --filter-button-width: 4.2rem; --filter-down-icon-margin: 0 -0.65rem 0 0; --sidebar-height: 1122px; --sidebar-min-height: 1098px;"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; block-all-mixed-content; form-action 'self'; frame-src https://store.tenable.com www.youtube.com; default-src 'self'; connect-src 'self' data.nessus-telemetry.tenable.com content.nessus-telemetry.tenable.com api.tenable.com www.tenable.com; script-src 'self' content.nessus-telemetry.tenable.com www.tenable.com; img-src 'self' data: data.nessus-telemetry.tenable.com content.nessus-telemetry.tenable.com pendo-static-5689996938182656.storage.googleapis.com s.ytimg.com i.ytimg.com; style-src 'self' content.nessus-telemetry.tenable.com data.nessus-telemetry.tenable.com pendo-static-5689996938182656.storage.googleapis.com www.tenable.com; object-src 'none'; base-uri 'self';">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="utf-8">
+        <title>Nessus Essentials / Folders / View Scan</title>
+        <link rel="stylesheet" href="Nessus%20Essentials%20_%20Folders%20_%20View%20Scan_files/nessus6-dark.css" id="theme-link">
+        <link rel="stylesheet" href="Nessus%20Essentials%20_%20Folders%20_%20View%20Scan_files/tenable_links.css">
+        <link rel="stylesheet" href="Nessus%20Essentials%20_%20Folders%20_%20View%20Scan_files/wizard_templates.css">
+        <!--[if lt IE 11]>
+            <script>
+                window.location = '/unsupported6.html';
+            </script>
+        <![endif]-->
+        <script src="Nessus%20Essentials%20_%20Folders%20_%20View%20Scan_files/nessus6.js"></script>
+        <script src="Nessus%20Essentials%20_%20Folders%20_%20View%20Scan_files/pendo-client.js"></script>
+        <!--Resource-Script-->
+    <link type="text/css" rel="stylesheet" href="Nessus%20Essentials%20_%20Folders%20_%20View%20Scan_files/guide.-323232.1724785207680.css" id="_pendo-css_"><link type="text/css" rel="stylesheet" href="Nessus%20Essentials%20_%20Folders%20_%20View%20Scan_files/1zqTaH7ovPtM7FWlbj7KcuOmosw.guide.css"><link type="text/css" rel="stylesheet" href="Nessus%20Essentials%20_%20Folders%20_%20View%20Scan_files/rwDvaJu1EKRswaJYyt3bdbpK62A.guide.css"></head>
+    <body>
+
+
+
+
+
+
+        
+    
+
+<section id="notifications">
+
+
+
+
+</section>
+
+
+<div data-domselect="banner-actions">
+    <div data-domselect="banners-acknowledge" class="hide">
+        <a href="#" data-domselect="dismiss-banner">Dismiss</a>
+    </div>
+    <span data-domselect="both-actions" class="hide">|</span>
+    <div data-domselect="multiple-banners-toggle" class="hide">
+        <a href="#" data-domselect="next">Next</a> (<span data-domselect="current"></span>/<span data-domselect="total"></span>)
+    </div>
+</div>
+
+<div data-domselect="update" data-banner="true" class="hide">
+    <section data-domselect="update" class="update"></section>
+    <div class="clear"></div>
+</div>
+
+<div data-domselect="feed_notification_banner" data-banner="true" class="hide">
+    <section data-domselect="feed_notification_banner" class="feed_notification_banner">
+        <i class="glyphicons alert inline"></i>
+        <span data-domselect="feed_notification_banner_text"></span>
+    </section>
+    <div class="clear"></div>
+</div>
+
+<div data-domselect="np7_upgrade_req_top_banner" data-banner="true" class="hide">
+    <section data-domselect="np7_upgrade_req_top_banner" class="npv7_update">
+        <i class="glyphicons alert inline"></i>
+        You are no longer receiving plugin updates! Upgrade now to Nessus Professional v10. <a href="#" data-domselect="npv7_upgrade_opt_in">Click here to get the new features.</a>
+    </section>
+    <div class="clear"></div>
+</div>
+
+<div data-domselect="feed_status_banner" data-banner="true" class="hide">
+    <section data-domselect="feed_status_banner" class="feed_status_banner">
+        <i class="glyphicons alert inline"></i>
+        There's an error with your feed. <a href="#/settings/about">Click here to view your license information.</a>
+    </section>
+    <div class="clear"></div>
+</div>
+
+<div data-domselect="restart_pending_banner" data-banner="true" class="hide">
+    <section data-domselect="restart_pending_banner" class="restart_pending_banner">
+        <i class="glyphicons alert inline"></i>
+        There is a  restart pending ().  Nessus will automatically restart when no scans are running.  <a href="#" data-action="restart-now">Click here to immediately restart.</a>    </section>
+    <div class="clear"></div>
+</div>
+
+<div data-domselect="ie11_not_supported_banner" data-banner="true" class="hide">
+    <section data-domselect="ie11_not_supported_banner" class="ie11_not_supported_banner">
+        <i class="glyphicons alert inline"></i>
+        Starting in version 10.0.0, Internet Explorer is no longer supported. Please use a supported <a href="https://docs.tenable.com/generalrequirements/Content/NessusScannerSoftwareRequirements.htm" target="_blank">browser</a>.
+    </section>
+    <div class="clear"></div>
+</div>
+
+<header>
+    <a class="logo essentials">Nessus</a>
+
+    <a href="#sidenav" class="aria-skip-link">Skip to side navigation</a>
+    <a href="#content" class="aria-skip-link">Skip to main content</a>
+
+
+            <a href="#/scans/folders/my-scans" class="topnav-menu on" data-topnav-menu="scans">Scans</a>
+
+    <a href="#/settings/about" class="topnav-menu" data-topnav-menu="settings">Settings</a>
+
+    <div>
+        <div id="nessus-status" class="floatleft"></div>
+        <a title="Resource Center" data-domselect="resource-menu" class="menu-resource glyphicons resource-question add-header-tip pendo-resource-center"></a>
+        <a href="#" title="Notification" class="menu-notifications glyphicons bell add-header-tip"></a>
+        <a href="#" data-domselect="user-menu" class="user-menu">
+            <span class="user-menu__text text-truncate">legalo1830</span>
+            <i class="glyphicons my-account user-menu__icon icon--small icon--dark"></i>
+        </a>
+    </div>
+</header>
+
+<section id="sidenav" class="small">
+    <ul role="navigation">    <li>
+        <span class="nav-title">Folders</span>
+        <span class="toggle-sidenav" data-group="Folders">Hide</span>
+        <div data-name="Folders">
+            <a href="#/scans/folders/my-scans" data-id="3" title="My Scans (S)" class="add-sidenav-tip">
+    <i class="native glyphicons folder"></i>
+
+    <span class="folder-name">
+        My Scans
+    </span>
+
+
+</a><a href="#/scans/folders/4" data-id="4" title="nessus-scan " class="add-sidenav-tip">
+    <i class="native glyphicons folder"></i>
+
+    <span class="folder-name">
+        nessus-scan
+    </span>
+
+
+                <i class="fontawesome down" data-id="4" data-name="nessus-scan"></i>
+</a><a href="#/scans/folders/all-scans" data-id="0" title="All Scans " class="add-sidenav-tip">
+    <i class="native glyphicons folder"></i>
+
+    <span class="folder-name">
+        All Scans
+    </span>
+
+
+</a><a href="#/scans/folders/trash" data-id="2" title="Trash " class="add-sidenav-tip">
+    <i class="native glyphicons bin"></i>
+
+    <span class="folder-name">
+        Trash
+    </span>
+
+
+</a>
+        </div>
+    </li>
+
+    <li class="hidden">
+        <span class="nav-title">Resources</span>
+        <span class="toggle-sidenav" data-group="Resources">Show</span>
+        <div class="hide">
+                    <a href="#/scans/policies" class="add-sidenav-tip" id="policies" title="Policies (P)">
+                        <i class="glyphicons svg-icon scan-policies-item">&nbsp;</i>
+                        <span class="nav-item">Policies</span>
+                    </a>
+
+                    <a href="#/scans/plugin-rules" title="Plugin Rules" class="add-sidenav-tip" id="plugin_rules">
+                        <i class="native glyphicons plugin-rules-item"></i>
+                        <span class="nav-item">Plugin Rules</span>
+                    </a>
+
+        </div>
+    </li>
+  <li id="rss-feed-icon" class="">
+      <span class="nav-item">RSS Feed</span>
+      <span class="toggle-sidenav" data-group="RSS Feed">Hide</span>
+      <div>
+          <a href="" title="Tenable News" class="add-sidenav-tip">
+              <i class="glyphicons svg-icon newspaper" data-action="rss-feed-expand"></i>
+          </a>
+      </div>
+  </li>
+</ul>
+
+    <div class="sidenav-resizer" tabindex="0" aria-label="Resize sidebar" role="separator"></div>
+
+      <div id="rss-feed" class="hide">    <div class="inner" title="Tenable News">
+      <div class="nav-btn rss-previous">
+          <i class="glyphicons chevron-left"></i>
+      </div>
+        <div class="nav-btn rss-next">
+            <i class="glyphicons chevron-right"></i>
+        </div>
+        <div class="content">
+            <h1 class="heading rss-feed-heading">Tenable News</h1>
+            <div class="content-contenter"><p class="title">NGINX2Root (CVE-2026-123007): Frequently asked que...</p></div>
+            <a class="read-more" href="https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx?src=nessus" target="_blank" rel="noreferrer">Read More</a>
+        </div>
+    </div>
+</div>
+
+    <div id="sidenav-toggle" class="add-sidenav-tip" title="Expand Menu (/)">
+        <i class="fontawesome next"></i>
+        <i class="fontawesome next"></i>
+    </div>
+
+    <div class="clear"></div>
+<div id="pendo-base-fbYgKpr1wAioKG3IY0AsOdT6rTo" data-layout="lightboxBlank" style="width: 100%; margin-top: 0px; float: none; vertical-align: baseline; display: block; visibility: visible;" class="_pendo-step-container"><div id="pendo-g-fbYgKpr1wAioKG3IY0AsOdT6rTo" data-relative-alignment="true" style="z-index: 1; pointer-events: all; position: relative; animation: none; width: 190px; float: none; vertical-align: baseline; display: block; visibility: visible; margin-right: 0px; height: 348px;" class="_pendo-step-container-size"><div aria-modal="false" tabindex="-1" role="dialog" id="pendo-guide-container-fbYgKpr1wAioKG3IY0AsOdT6rTo" style="background-color: rgb(72, 83, 98); position: relative; border-radius: 7px; padding: 32px; height: 100%; box-sizing: border-box; border: 1px solid rgb(187, 187, 187); box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 0px 0px; float: none; vertical-align: baseline; display: block;" class="_pendo-step-container-styles"><div id="pendo-code-01084fdd" style="display: block; float: none; vertical-align: baseline;"></div><div id="pendo-row-5f2badc6" data-pendo-display-flex="true" data-pendo-justify-content="flex-start" style="background-color: rgba(255, 255, 255, 0); margin: 0px; padding: 16px; position: static; float: none; vertical-align: baseline; display: block;" data-_pendo-row-1="" class="_pendo-row"><div id="pendo-text-64b27ede" style="color: rgb(176, 182, 192); font-size: 17px; letter-spacing: 0px; line-height: 1.2; overflow-wrap: break-word; padding: 0px; position: relative; text-transform: uppercase; font-family: inherit; font-weight: 500; text-decoration: none; display: block; text-align: left; margin: 0px; width: inherit; float: none; vertical-align: baseline; max-width: 167.133px;" class="bb-text _pendo-text-subTitle" data-_pendo-text-subtitle-1=""><div id="pendo-text-e0a89022" style="font-size: inherit; text-align: inherit; color: inherit; padding: 0px; margin: 0px; line-height: inherit; font-family: inherit; font-style: inherit; font-weight: inherit; text-transform: inherit; letter-spacing: inherit; position: relative; display: block; width: auto; overflow-wrap: break-word; float: none; vertical-align: baseline;" class="bb-text _pendo-simple-text" data-_pendo-simple-text-4=""><h3 id="pendo-text-e05b9630" style="font-size: inherit; text-align: inherit; color: inherit; padding: 0px; margin: 0px; line-height: inherit; font-family: inherit; font-style: inherit; font-weight: inherit; text-transform: inherit; letter-spacing: inherit; position: relative; display: block; width: auto; overflow-wrap: break-word; float: none; vertical-align: baseline; white-space: pre-wrap;" class="bb-text _pendo-simple-text" data-_pendo-simple-text-1="">Black Friday &amp; Cyber Monday Offer: </h3><h3 id="pendo-text-08c1747f" style="font-size: inherit; text-align: inherit; color: inherit; padding: 0px; margin: 0px; line-height: inherit; font-family: inherit; font-style: inherit; font-weight: inherit; text-transform: inherit; letter-spacing: inherit; position: relative; display: block; width: auto; overflow-wrap: break-word; float: none; vertical-align: baseline;" class="bb-text _pendo-simple-text" data-_pendo-simple-text-3=""><strong id="pendo-text-47457b66" style="font-size: inherit; text-align: inherit; color: inherit; padding: 0px; margin: 0px; line-height: inherit; font-family: inherit; font-weight: 700; text-transform: inherit; letter-spacing: inherit; position: relative; display: inline; width: auto; overflow-wrap: break-word; float: none; vertical-align: baseline; white-space: pre-wrap; max-width: none;" class="bb-text _pendo-text-bold _pendo-simple-text" data-_pendo-text-bold-1="" data-_pendo-simple-text-2="">35% off Tenable Nessus</strong></h3></div></div></div><div id="pendo-row-d01f9aec" data-pendo-display-flex="true" data-pendo-justify-content="flex-start" style="background-color: rgba(255, 255, 255, 0); margin: 0px; padding: 0px 16px 16px; position: static; float: none; vertical-align: baseline; display: block;" data-_pendo-row-2="" class="_pendo-row"><div id="pendo-text-c4e97d1c" style="color: rgb(224, 228, 232); font-size: 15px; letter-spacing: 0px; line-height: 1.4; overflow-wrap: break-word; padding: 0px; position: relative; text-transform: none; font-family: inherit; font-weight: 400; text-decoration: none; display: block; text-align: left; margin: 0px; width: inherit; float: none; vertical-align: baseline; max-width: 167.133px;" class="bb-text _pendo-text-paragraph" data-_pendo-text-paragraph-1=""><div id="pendo-text-186a14ef" style="font-size: inherit; text-align: inherit; color: inherit; padding: 0px; margin: 0px; line-height: inherit; font-family: inherit; font-style: inherit; font-weight: inherit; text-transform: inherit; letter-spacing: inherit; position: relative; display: block; width: auto; overflow-wrap: break-word; float: none; vertical-align: baseline;" class="bb-text _pendo-simple-text" data-_pendo-simple-text-5=""><p id="pendo-text-015911e2" style="font-size: inherit; text-align: inherit; color: inherit; padding: 0px; margin: 0px; line-height: inherit; font-family: inherit; font-style: inherit; font-weight: inherit; text-transform: inherit; letter-spacing: inherit; position: relative; display: block; width: auto; overflow-wrap: break-word; float: none; vertical-align: baseline; white-space: pre-wrap; max-width: 167.133px;" class="bb-text _pendo-text-plain" data-_pendo-text-plain-1="">Go beyond the free version. From now until Nov 30, take 35% off new subscriptions of Tenable Nessus.</p></div></div></div><div id="pendo-row-bb9e9043" data-pendo-display-flex="true" data-pendo-justify-content="flex-end" style="background-color: rgba(255, 255, 255, 0); margin: 0px; padding: 0px 16px; position: static; float: none; vertical-align: baseline; display: block;" data-_pendo-row-3="" class="_pendo-row"><div class="pendo-mock-flexbox-row" style="display: block; position: relative; width: 100%; min-height: 67px;"><div style="display: inline-block; position: absolute; vertical-align: top; right: 0px;" class="pendo-mock-flexbox-element"><button role="link" id="pendo-button-19401c9c" class="bb-button _pendo-button-primaryButton _pendo-button" style="display: block; color: rgb(255, 255, 255); font-weight: 500; letter-spacing: 0px; line-height: 1; position: relative; text-align: center; text-transform: none; min-width: 0px; background-color: rgb(17, 110, 123); background-image: none; border-radius: 6px; font-family: inherit; font-size: 15px; padding: 1px 15px; white-space: pre-wrap; width: auto; margin: 0px; overflow-wrap: break-word; border: 1px solid rgb(17, 110, 123); float: none; vertical-align: baseline; max-width: none;" type="button" data-_pendo-button-primarybutton-1="" data-_pendo-button-1="">Buy Now</button></div></div></div></div></div></div></section>
+
+<section id="layout" class="small">
+    <section id="titlebar">        <span id="export" class="button dropdown export floatright">
+            <span>Export</span>
+            <i class="fontawesome down"></i>
+            <div class="clear"></div>
+            <ul>
+            </ul>
+        </span>
+        <a href="#" id="generate-scan-report" class="button floatright">Report</a>
+<div class="title-box"><h1 class="has-back">My Basic Network Scan</h1>
+<div class="clear"></div>
+    <a href="#/scans/folders/my-scans"><i class="glyphicons back floatleft"></i> Back to My Scans</a>
+</div>    <span id="launch-dropdown" class="button dropdown floatright">
+        <span>Launch</span>
+        <i class="fontawesome down"></i>
+        <div class="clear"></div>
+        <ul>
+            <li id="launch-default" data-value="default">Default</li>
+            <li id="launch-selected" data-value="selected" class="hide">Selected</li>
+            <li id="launch-custom" data-value="custom" class="">Custom</li>
+        </ul>
+    </span>
+
+<ul class="button-bar">
+    <li id="configure" class="">Configure</li>
+        <li id="launch" class="hide">Launch</li>
+            <li id="audit-trail" class="">Audit Trail</li>
+</ul>
+
+<a href="#" id="vulnerabilities-modify" class="button-bar button modify-button floatright hide">Modify</a>
+<a href="#" id="history-delete" class="button floatright hide">Delete</a>
+
+    <a href="#" id="history-diff" class="button floatright hide">Diff</a>
+
+<a href="#" id="vulnerabilities-wake" class="button floatright hide">Wake</a>
+
+<span id="snooze-dropdown" class="button-bar button dropdown snooze floatright hide">
+    <span>Snooze</span>
+    <i class="fontawesome down"></i>
+    <div class="clear"></div>
+    <ul>
+        <li class="nohover bb1 bold">Snooze for...</li>
+        <li data-value="1">1 Day</li>
+        <li data-value="7">1 Week</li>
+        <li data-value="30">1 Month</li>
+        <li data-value="0">Custom</li>
+    </ul>
+</span>
+
+    <span id="hosts-more" class="button-bar button dropdown more floatright hide">
+        <span>More</span>
+        <i class="fontawesome down"></i>
+        <div class="clear"></div>
+        <ul>
+            <li id="hosts-delete">Delete</li>
+            <li id="create-scan">Create Scan</li>
+        </ul>
+    </span>
+
+
+
+</section>
+    <section id="tabs" role="navigation" class=""><a id="scans-show-hosts" href="#/scans/reports/9/hosts">Hosts <span>1</span></a><a id="scans-show-vulnerabilities" href="#/scans/reports/9/vulnerabilities" class="on">Vulnerabilities <span>70</span></a><a id="scans-show-remediations" href="#/scans/reports/9/remediations">Remediations <span>2</span></a><a id="scans-show-notes" href="#/scans/reports/9/notes">Notes <span>9</span></a><a id="scans-show-history" href="#/scans/reports/9/history">History <span>1</span></a></section>
+    <section id="content" role="main">
+        <section><div class="right-column"><div class="scan-details-messages">
+
+
+        <div data-domselect="record-threshold" class="threshold-alert-message hide">
+            <i class="glyphicons alert"></i>
+            <span class="msg">Notice: Limiting table to 2,500 <span data-domselect="count"></span> records. Use advanced filters to see specific results.</span>
+            <div class="clear"></div>
+        </div>
+        <div class="clear"></div>
+            
+            <div class="clear"></div>
+        
+        <div class="clear"></div>
+
+    <div class="clear"></div>
+</div>
+
+
+<h5 class="right-column-header">Scan Details</h5>
+
+<div class="right-column-section">
+
+        <span class="floatleft w30p mb5">Policy:</span>
+        <span class="floatleft w70p mb5">Basic Network Scan</span>
+        <div class="clear"></div>
+
+        <span class="floatleft w30p mb5">Status:</span>
+        <span class="floatleft w70p mb5 capitalize">
+                completed
+        </span>
+        <div class="clear"></div>
+
+        <span class="floatleft w30p mb5">Severity Base:</span>
+        <span class="floatleft w70p mb5">
+            CVSS v3.0
+                        <i class="glyphicons scan-severity-rating-base edit"></i>
+        </span>
+        <div class="clear"></div>
+
+
+            <span class="floatleft w30p mb5">Scanner:</span>
+            <span class="floatleft w70p mb5">Local Scanner</span>
+            <div class="clear"></div>
+
+                <span class="floatleft w30p mb5">Start:</span>
+                <span class="floatleft w70p mb5">Today at 5:25 PM</span>
+                <div class="clear"></div>
+
+                <span class="floatleft w30p mb5">End:</span>
+                <span class="floatleft w70p mb5">Today at 5:55 PM</span>
+                <div class="clear"></div>
+
+                <span class="floatleft w30p mb5">Elapsed:</span>
+                <span class="floatleft w70p mb5">30 minutes</span>
+                <div class="clear"></div>
+
+</div>
+<div class="clear"></div>
+
+
+
+            <h5>Vulnerabilities</h5>
+            <div class="sidebar-chart vulnerabilities">
+                <div data-domselect="chart" class="chart-container chart">
+                    <div class="canvas-container">
+                        <div data-domselect="chart__count" class="chart__count--dynamic"></div>
+                        <canvas id="scan-details-right-column-chart-vulnerabilities" class="ht120 w130pxs" width="90" height="83" style="display: block; box-sizing: border-box; height: 118.967px; width: 129px;"></canvas>
+                    </div>
+                    <ul data-domselect="chart__legend" class="chart__legend">
+                        <li><div class="CRITICAL"></div> Critical</li>
+                        <li><div class="HIGH"></div> High</li>
+                        <li><div class="MEDIUM"></div> Medium</li>
+                        <li><div class="LOW"></div> Low</li>
+                        <li><div class="INFO"></div> Info</li>
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+
+
+</div>
+<div class="main-column"><div data-domselect="Table Searchbox" class=" ">
+    <div id="searchbox" class="searchbox table-vulnerabilities-search" data-advanced="true" data-columns="[5]" data-prefixes="[{&quot;prefix&quot;:&quot;sev:&quot;,&quot;column&quot;:1},{&quot;prefix&quot;:&quot;id:&quot;,&quot;column&quot;:8}]" data-logic="and" data-use-custom="false">
+            <a href="#" id="advanced-search" class="advanced-search"><span class="hide"></span>Filter <i class="fontawesome down"></i></a>
+        <input data-domselect="searchInput" data-for-table-selector="table.vulnerabilities" type="text" placeholder="Search Vulnerabilities" data-search="search-vulnerabilities" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search">
+        <i data-domselect="searchIcon" class="glyphicons search"></i>
+        <i data-domselect="removeSearchIcon" class="glyphicons remove hide"></i>
+    </div>
+
+    <span data-domselect="Total Records"><b>70</b> Vulnerabilities</span>
+
+    <div class="clear"></div>
+</div>
+<div id="DataTables_Table_130_wrapper" class="dataTables_wrapper no-footer"><table class="vulnerabilities dataTable no-footer" id="DataTables_Table_130" aria-describedby="DataTables_Table_130_info">
+    <thead>
+        <tr><th class="w40 sorting_disabled" rowspan="1" colspan="1" aria-label="
+    Select all rows
+
+"><div class="select-all" role="checkbox" aria-checked="false" aria-live="assertive" tabindex="0">
+    <span class="aria-text">Select all rows</span>
+</div>
+</th><th class="pointer w75 sorting sorting_desc" tabindex="0" aria-controls="DataTables_Table_130" rowspan="1" colspan="1" aria-sort="descending" aria-label="Sev: activate to sort column ascending">Sev</th><th class="pointer center w60 pr10 sorting sorting_desc" tabindex="0" aria-controls="DataTables_Table_130" rowspan="1" colspan="1" aria-label="CVSS: activate to sort column ascending">CVSS</th><th class="pointer center w60 pr10 sorting sorting_desc" tabindex="0" aria-controls="DataTables_Table_130" rowspan="1" colspan="1" aria-label="VPR: activate to sort column ascending">VPR</th><th class="pointer center w60 pr10 sorting sorting_desc" tabindex="0" aria-controls="DataTables_Table_130" rowspan="1" colspan="1" aria-label="EPSS: activate to sort column ascending">EPSS</th><th class="pointer sorting sorting_asc" tabindex="0" aria-controls="DataTables_Table_130" rowspan="1" colspan="1" aria-label="Name: activate to sort column ascending">Name</th><th class="pointer w250 sorting sorting_asc" tabindex="0" aria-controls="DataTables_Table_130" rowspan="1" colspan="1" aria-label="Family: activate to sort column ascending">Family</th><th class="pointer center w60 pr10 sorting sorting_desc" tabindex="0" aria-controls="DataTables_Table_130" rowspan="1" colspan="1" aria-label="Count: activate to sort column ascending">Count</th><th class="hide sorting_disabled" rowspan="1" colspan="1" aria-label=""></th><th class="w50 sorting_disabled" rowspan="1" colspan="1" aria-label=""></th><th class="edit-header w50 sorting" tabindex="0" aria-controls="DataTables_Table_130" rowspan="1" colspan="1" aria-label=": activate to sort column ascending"><i class="glyphicons gear table-settings add-tip" original-title="Settings"></i></th></tr>
+    </thead>
+    <tbody>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+    <tr class="vulnerability add-plugin-id-tip odd" data-id="201352" data-severity="4" data-severity-index="112" original-title="Plugin ID: 201352">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="4" data-search="4"><span class="sev-indicator sev-4  ">Critical</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="10.0" data-search="10.0">10.0
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Canonical Ubuntu Linux SEoL (8.04.x)">Canonical Ubuntu Linux SEoL (8.04.x)</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">201352</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" data-id="201352" original-title="Snooze"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="4" class="glyphicons edit add-tip pointer" original-title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" data-id="61708" data-severity="4" data-severity-index="110" original-title="Plugin ID: 61708">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="4" data-search="4"><span class="sev-indicator sev-4  ">Critical</span></td>
+                        <td class="center pointer pr10 add-tip sorting_2" title="CVSS v2.0 score" data-order="10.0" data-search="10.0">10.0
+                            *
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="VNC Server 'password' Password">VNC Server 'password' Password</td>
+                    <td class="pointer sorting_3">Gain a shell remotely</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">61708</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="61708"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="4" class="glyphicons edit add-tip pointer" original-title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" data-id="20007" data-severity="4" data-severity-index="116" original-title="Plugin ID: 20007">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="4" data-search="4"><span class="sev-indicator sev-4  ">Critical</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="9.8" data-search="9.8">9.8
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSL Version 2 and 3 Protocol Detection">SSL Version 2 and 3 Protocol Detection</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">20007</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="20007"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="4" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 51988" data-id="51988" data-severity="4" data-severity-index="113">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="4" data-search="4"><span class="sev-indicator sev-4  ">Critical</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="9.8" data-search="9.8">9.8
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Bind Shell Backdoor Detection">Bind Shell Backdoor Detection</td>
+                    <td class="pointer sorting_3">Backdoors</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">51988</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="51988"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="4" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="Apache Tomcat (Multiple Issues)" data-id="171340" data-severity="4" data-severity-index="114">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="4" data-search="4 2 0"><span class="sev-indicator sev-4  mixed">Mixed</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Apache Tomcat SEoL (&lt;= 5.5.x)"><i class="glyphicons vuln-group"></i> <span class="vuln-group">4</span>Apache Tomcat (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Web Servers</td>
+                    <td class="center pointer pr10 sorting_3">4</td>
+                    <td class="vulnerability-plugin-id hide">171340</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="171340"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="4" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="SSL (Multiple Issues)" data-id="32321" data-severity="4" data-severity-index="117">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="4" data-search="4"><span class="sev-indicator sev-4  ">Critical</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Debian OpenSSH/OpenSSL Package Random Number Generator Weakness (SSL check)"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>SSL (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Gain a shell remotely</td>
+                    <td class="center pointer pr10 sorting_3">3</td>
+                    <td class="vulnerability-plugin-id hide">32321</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="32321"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="4" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 90509" data-id="90509" data-severity="3" data-severity-index="105">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="3" data-search="3"><span class="sev-indicator sev-3  ">High</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="7.5" data-search="7.5">7.5
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order="4.9">4.9</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.3718">0.3718</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Samba Badlock Vulnerability">Samba Badlock Vulnerability</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">90509</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="90509"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="3" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 10205" data-id="10205" data-severity="3" data-severity-index="106">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="3" data-search="3"><span class="sev-indicator sev-3  ">High</span></td>
+                        <td class="center pointer pr10 add-tip sorting_2" title="CVSS v2.0 score" data-order="7.5" data-search="7.5">7.5
+                            *
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order="4.9">4.9</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.119">0.119</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="rlogin Service Detection">rlogin Service Detection</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">10205</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="10205"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="3" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 42256" data-id="42256" data-severity="3" data-severity-index="107">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="3" data-search="3"><span class="sev-indicator sev-3  ">High</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="7.5" data-search="7.5">7.5
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="NFS Shares World Readable">NFS Shares World Readable</td>
+                    <td class="pointer sorting_3">RPC</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">42256</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="42256"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="3" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="SSL (Multiple Issues)" data-id="42873" data-severity="3" data-severity-index="109">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="3" data-search="3 2 1 0"><span class="sev-indicator sev-3  mixed">Mixed</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSL Medium Strength Cipher Suites Supported (SWEET32)"><i class="glyphicons vuln-group"></i> <span class="vuln-group">15</span>SSL (Multiple Issues)</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">28</td>
+                    <td class="vulnerability-plugin-id hide">42873</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="42873"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="3" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="ISC Bind (Multiple Issues)" data-id="136769" data-severity="3" data-severity-index="108">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="3" data-search="3 2 0"><span class="sev-indicator sev-3  mixed">Mixed</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="ISC BIND Service Downgrade / Reflected DoS"><i class="glyphicons vuln-group"></i> <span class="vuln-group">5</span>ISC Bind (Multiple Issues)</td>
+                    <td class="pointer sorting_3">DNS</td>
+                    <td class="center pointer pr10 sorting_3">5</td>
+                    <td class="vulnerability-plugin-id hide">136769</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="136769"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="3" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 104743" data-id="104743" data-severity="2" data-severity-index="99">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2"><span class="sev-indicator sev-2  ">Medium</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="6.5" data-search="6.5">6.5
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="TLS Version 1.0 Protocol Detection">TLS Version 1.0 Protocol Detection</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">104743</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="104743"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 42263" data-id="42263" data-severity="2" data-severity-index="86">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2"><span class="sev-indicator sev-2  ">Medium</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="6.5" data-search="6.5">6.5
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Unencrypted Telnet Server">Unencrypted Telnet Server</td>
+                    <td class="pointer sorting_3">Misc.</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">42263</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="42263"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 89058" data-id="89058" data-severity="2" data-severity-index="89">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2"><span class="sev-indicator sev-2  ">Medium</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="5.9" data-search="5.9">5.9
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order="6.0">6.0</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.8211">0.8211</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSL DROWN Attack Vulnerability (Decrypting RSA with Obsolete and Weakened eNcryption)">SSL DROWN Attack Vulnerability (Decrypting RSA with Obsolete and Weakened eNcryption)</td>
+                    <td class="pointer sorting_3">Misc.</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">89058</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="89058"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 31705" data-id="31705" data-severity="2" data-severity-index="90">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2"><span class="sev-indicator sev-2  ">Medium</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="5.9" data-search="5.9">5.9
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order="3.0">3.0</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.1825">0.1825</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSL Anonymous Cipher Suites Supported">SSL Anonymous Cipher Suites Supported</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">31705</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="31705"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 10114" data-id="10114" data-severity="2" data-severity-index="96">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2"><span class="sev-indicator sev-2  ">Medium</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="4.0" data-search="4.0">4.0
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order="3.2">3.2</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.3215">0.3215</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="ICMP Timestamp Request Remote Date Disclosure">ICMP Timestamp Request Remote Date Disclosure</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">10114</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="10114"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="SSH (Multiple Issues)" data-id="90317" data-severity="2" data-severity-index="91">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2 1 0"><span class="sev-indicator sev-2  mixed">Mixed</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSH Weak Algorithms Supported"><i class="glyphicons vuln-group"></i> <span class="vuln-group">6</span>SSH (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Misc.</td>
+                    <td class="center pointer pr10 sorting_3">6</td>
+                    <td class="vulnerability-plugin-id hide">90317</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="90317"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="HTTP (Multiple Issues)" data-id="11213" data-severity="2" data-severity-index="97">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2 0"><span class="sev-indicator sev-2  mixed">Mixed</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="HTTP TRACE / TRACK Methods Allowed"><i class="glyphicons vuln-group"></i> <span class="vuln-group">3</span>HTTP (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Web Servers</td>
+                    <td class="center pointer pr10 sorting_3">5</td>
+                    <td class="vulnerability-plugin-id hide">11213</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="11213"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="SMB (Multiple Issues)" data-id="57608" data-severity="2" data-severity-index="93">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2 0"><span class="sev-indicator sev-2  mixed">Mixed</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SMB Signing not required"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>SMB (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Misc.</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">57608</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="57608"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="TLS (Multiple Issues)" data-id="81606" data-severity="2" data-severity-index="87">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2 1"><span class="sev-indicator sev-2  mixed">Mixed</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSL/TLS EXPORT_RSA &lt;= 512-bit Cipher Suites Supported (FREAK)"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>TLS (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Misc.</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">81606</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="81606"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="TLS (Multiple Issues)" data-id="52611" data-severity="2" data-severity-index="92">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="2" data-search="2 0"><span class="sev-indicator sev-2  mixed">Mixed</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SMTP Service STARTTLS Plaintext Command Injection"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>TLS (Multiple Issues)</td>
+                    <td class="pointer sorting_3">SMTP problems</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">52611</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="52611"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="2" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 83875" data-id="83875" data-severity="1" data-severity-index="81">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="1" data-search="1"><span class="sev-indicator sev-1  ">Low</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="3.7" data-search="3.7">3.7
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order="1.2">1.2</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.9986">0.9986</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSL/TLS Diffie-Hellman Modulus &lt;= 1024 Bits (Logjam)">SSL/TLS Diffie-Hellman Modulus &lt;= 1024 Bits (Logjam)</td>
+                    <td class="pointer sorting_3">Misc.</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">83875</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="83875"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="1" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 10407" data-id="10407" data-severity="1" data-severity-index="79">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="1" data-search="1"><span class="sev-indicator sev-1  ">Low</span></td>
+                        <td class="center pointer pr10 add-tip sorting_2" title="CVSS v2.0 score" data-order="2.6" data-search="2.6">2.6
+                            *
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="X Server Detection">X Server Detection</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">10407</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="10407"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="1" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="SMB (Multiple Issues)" data-id="11011" data-severity="0" data-severity-index="69">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Microsoft Windows SMB Service Detection"><i class="glyphicons vuln-group"></i> <span class="vuln-group">6</span>SMB (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Windows</td>
+                    <td class="center pointer pr10 sorting_3">7</td>
+                    <td class="vulnerability-plugin-id hide">11011</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="11011"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="TLS (Multiple Issues)" data-id="56984" data-severity="0" data-severity-index="65">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSL / TLS Versions Supported"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>TLS (Multiple Issues)</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">4</td>
+                    <td class="vulnerability-plugin-id hide">56984</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="56984"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="DNS (Multiple Issues)" data-id="11002" data-severity="0" data-severity-index="73">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="DNS Server Detection"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>DNS (Multiple Issues)</td>
+                    <td class="pointer sorting_3">DNS</td>
+                    <td class="center pointer pr10 sorting_3">3</td>
+                    <td class="vulnerability-plugin-id hide">11002</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="11002"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="FTP (Multiple Issues)" data-id="10092" data-severity="0" data-severity-index="72">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="FTP Server Detection"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>FTP (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">3</td>
+                    <td class="vulnerability-plugin-id hide">10092</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="10092"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="VNC (Multiple Issues)" data-id="19288" data-severity="0" data-severity-index="7">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="VNC Server Security Type Detection"><i class="glyphicons vuln-group"></i> <span class="vuln-group">3</span>VNC (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">3</td>
+                    <td class="vulnerability-plugin-id hide">19288</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="19288"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="Apache HTTP Server (Multiple Issues)" data-id="18261" data-severity="0" data-severity-index="56">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Apache Banner Linux Distribution Disclosure"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>Apache HTTP Server (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Web Servers</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">18261</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="18261"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="PHP (Multiple Issues)" data-id="84574" data-severity="0" data-severity-index="52">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Backported Security Patch Detection (PHP)"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>PHP (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Web Servers</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">84574</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="84574"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="RPC (Multiple Issues)" data-id="53335" data-severity="0" data-severity-index="27">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="RPC portmapper (TCP)"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>RPC (Multiple Issues)</td>
+                    <td class="pointer sorting_3">RPC</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">53335</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="53335"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="SSH (Multiple Issues)" data-id="39520" data-severity="0" data-severity-index="51">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Backported Security Patch Detection (SSH)"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>SSH (Multiple Issues)</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">39520</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="39520"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip odd" title="SSH (Multiple Issues)" data-id="149334" data-severity="0" data-severity-index="17">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="SSH Password Authentication Accepted"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>SSH (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">149334</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="149334"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability group add-plugin-id-tip even" title="Web Server (Multiple Issues)" data-id="20108" data-severity="0" data-severity-index="3">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                        <td class="center pointer pr10 sorting_3" data-order="0.00001" data-search="">...</td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Web Server / Application favicon.ico Vendor Fingerprinting"><i class="glyphicons vuln-group"></i> <span class="vuln-group">2</span>Web Server (Multiple Issues)</td>
+                    <td class="pointer sorting_3">Web Servers</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">20108</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="20108"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 11219" data-id="11219" data-severity="0" data-severity-index="78">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Nessus SYN scanner">Nessus SYN scanner</td>
+                    <td class="pointer sorting_3">Port scanners</td>
+                    <td class="center pointer pr10 sorting_3">25</td>
+                    <td class="vulnerability-plugin-id hide">11219</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="11219"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 11111" data-id="11111" data-severity="0" data-severity-index="77">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="RPC Services Enumeration">RPC Services Enumeration</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">10</td>
+                    <td class="vulnerability-plugin-id hide">11111</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="11111"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 22964" data-id="22964" data-severity="0" data-severity-index="76">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Service Detection">Service Detection</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">10</td>
+                    <td class="vulnerability-plugin-id hide">22964</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="22964"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 277650" data-id="277650" data-severity="0" data-severity-index="75">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Remote Services Not Using Post-Quantum Ciphers">Remote Services Not Using Post-Quantum Ciphers</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">3</td>
+                    <td class="vulnerability-plugin-id hide">277650</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="277650"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 11154" data-id="11154" data-severity="0" data-severity-index="74">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Unknown Service Detection: Banner Retrieval">Unknown Service Detection: Banner Retrieval</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">3</td>
+                    <td class="vulnerability-plugin-id hide">11154</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="11154"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 10719" data-id="10719" data-severity="0" data-severity-index="68">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="MySQL Server Detection">MySQL Server Detection</td>
+                    <td class="pointer sorting_3">Databases</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">10719</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="10719"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 50845" data-id="50845" data-severity="0" data-severity-index="67">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="OpenSSL Detection">OpenSSL Detection</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">50845</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="50845"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 22227" data-id="22227" data-severity="0" data-severity-index="66">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="RMI Registry Detection">RMI Registry Detection</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">2</td>
+                    <td class="vulnerability-plugin-id hide">22227</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="22227"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 21186" data-id="21186" data-severity="0" data-severity-index="57">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="AJP Connector Detection">AJP Connector Detection</td>
+                    <td class="pointer sorting_3">Service detection</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">21186</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="21186"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 39519" data-id="39519" data-severity="0" data-severity-index="53">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Backported Security Patch Detection (FTP)">Backported Security Patch Detection (FTP)</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">39519</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="39519"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 39521" data-id="39521" data-severity="0" data-severity-index="50">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Backported Security Patch Detection (WWW)">Backported Security Patch Detection (WWW)</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">39521</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="39521"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 45590" data-id="45590" data-severity="0" data-severity-index="49">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Common Platform Enumeration (CPE)">Common Platform Enumeration (CPE)</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">45590</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="45590"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 54615" data-id="54615" data-severity="0" data-severity-index="48">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Device Type">Device Type</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">54615</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="54615"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 35716" data-id="35716" data-severity="0" data-severity-index="44">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Ethernet Card Manufacturer Detection">Ethernet Card Manufacturer Detection</td>
+                    <td class="pointer sorting_3">Misc.</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">35716</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="35716"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip odd" title="Plugin ID: 86420" data-id="86420" data-severity="0" data-severity-index="43">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Ethernet MAC Addresses">Ethernet MAC Addresses</td>
+                    <td class="pointer sorting_3">General</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">86420</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="86420"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr><tr class="vulnerability add-plugin-id-tip even" title="Plugin ID: 19506" data-id="19506" data-severity="0" data-severity-index="38">
+                    <td class="select"><div role="checkbox" aria-checked="false" class="checkbox"></div></td>
+                        <td class="pointer sorting_1" data-order="0" data-search="0"><span class="sev-indicator sev-0  ">Info</span></td>
+                        <td class="center pointer pr10 sorting_2" data-order="" data-search="">
+                            
+                        </td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                        <td class="center pointer pr10 sorting_3" data-order=""></td>
+                    <td class="vulnerability-name pointer pr20 sorting_3" data-name="Nessus Scan Information">Nessus Scan Information</td>
+                    <td class="pointer sorting_3">Settings</td>
+                    <td class="center pointer pr10 sorting_3">1</td>
+                    <td class="vulnerability-plugin-id hide">19506</td>
+                        <td>
+                                <i class="glyphicons snooze add-tip pointer" title="Snooze" data-id="19506"></i>
+                        </td>
+                        <td>
+                            <i id="vulnerabilities-modify" data-severity="0" class="glyphicons edit add-tip pointer" title="Modify"></i>
+                        </td>
+                </tr></tbody>
+</table><div class="dataTables_length" id="DataTables_Table_130_length"><label>Results per page <select name="DataTables_Table_130_length" aria-controls="DataTables_Table_130" class="select2-hidden-accessible" data-select2-id="4391" tabindex="-1" aria-hidden="true"><option value="50" data-select2-id="4393" selected="selected">50</option><option value="100">100</option><option value="150">150</option><option value="200">200</option></select><span class="select2 select2-container select2-container--nessus" dir="ltr" data-select2-id="4392" style="width: 60px;"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-DataTables_Table_130_length-q6-container"><span class="select2-selection__rendered" id="select2-DataTables_Table_130_length-q6-container" role="textbox" aria-readonly="true" title="50">50</span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span></label></div><div class="dataTables_paginate paging_full" id="DataTables_Table_130_paginate"><a class="paginate_button first disabled" aria-controls="DataTables_Table_130" data-dt-idx="first" tabindex="-1" id="DataTables_Table_130_first"></a><a class="paginate_button previous disabled" aria-controls="DataTables_Table_130" data-dt-idx="previous" tabindex="-1" id="DataTables_Table_130_previous"></a><a class="paginate_button next add-tip" aria-controls="DataTables_Table_130" data-dt-idx="next" tabindex="0" id="DataTables_Table_130_next" title="Next"></a><a class="paginate_button last add-tip" aria-controls="DataTables_Table_130" data-dt-idx="last" tabindex="0" id="DataTables_Table_130_last" title="Last"></a></div><div class="dataTables_info" id="DataTables_Table_130_info" role="status" aria-live="polite">Showing: 1 to 50 of 70</div></div></div>
+<div class="clear"></div></section>
+    
+</section>
+    <div class="clear"></div>
+</section>
+
+<div data-domselect="main-scroll-to-top" class="scroll-to-top hide" tabindex="0"></div>
+
+</body></html>

@@ -1,0 +1,21 @@
+# Nmap 7.99 scan initiated Fri Nov 27 11:35:50 2026 as: /usr/lib/nmap/nmap -sU -T4 -oN nmap_udp.txt 192.168.56.6/24
+mass_dns: warning: Unable to determine any DNS servers. Reverse DNS is disabled. Try using --system-dns or specify valid servers with --dns-servers
+Nmap scan report for 192.168.56.1
+Host is up (0.0011s latency).
+All 1000 scanned ports on 192.168.56.1 are in ignored states.
+Not shown: 1000 open|filtered udp ports (no-response)
+MAC Address: 0A:00:27:00:00:0C (Unknown)
+
+Nmap scan report for 192.168.56.2
+Host is up (0.00061s latency).
+Not shown: 999 closed udp ports (port-unreach)
+PORT   STATE         SERVICE
+67/udp open|filtered dhcps
+MAC Address: 08:00:27:CD:60:F5 (Oracle VirtualBox virtual NIC)
+
+Nmap scan report for 192.168.56.6
+Host is up (0.0000070s latency).
+All 1000 scanned ports on 192.168.56.6 are in ignored states.
+Not shown: 1000 closed udp ports (port-unreach)
+
+# Nmap done at Fri Nov 27 11:35:57 2026 -- 256 IP addresses (3 hosts up) scanned in 7.08 seconds
